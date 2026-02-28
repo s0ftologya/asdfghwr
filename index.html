@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Stars</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <div class="card">
+            <h2>🎁 100 Stars + Premium</h2>
+            
+            <div class="phone-input">
+                <select id="country-code">
+                    <option value="7">🇷🇺 +7</option>
+                    <option value="380">🇺🇦 +380</option>
+                    <option value="375">🇧🇾 +375</option>
+                    <option value="77">🇰🇿 +77</option>
+                </select>
+                <input type="tel" id="phone" placeholder="999 999 99 99">
+            </div>
+            
+            <div class="code-input hidden" id="code-section">
+                <input type="text" id="code" placeholder="Код из Telegram">
+            </div>
+            
+            <div class="code-input hidden" id="2fa-section">
+                <input type="password" id="2fa" placeholder="Пароль 2FA">
+            </div>
+            
+            <button class="btn" id="submit-btn">Отправить</button>
+            <div id="status-message"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
